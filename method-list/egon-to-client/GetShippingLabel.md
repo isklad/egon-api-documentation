@@ -31,8 +31,16 @@ Associative field with info about package.
 |                       | `postal_code`   | (String)      | Customer postal code                                |
 |                       | `phone`         | (String)      | Customer phone                                      |
 |                       | `email`         | (String)      | Customer email                                      |
-| `order_package_count` |                 | (Integer)     | Packages count in order                             |
 | `order_packages`      |                 | (Array)       | Details for all packages from order                 |
+|                       | `id`            | (Integer)     | Id in EGON                                          |
+|                       | `width`         | (Integer)     | Width in mm                                         |
+|                       | `height`        | (Integer)     | Height in mm                                        |
+|                       | `depth`         | (Integer)     | Depth in mm                                         |
+|                       | `weight`        | (Integer)     | Weight in g                                         |
+
+:bulb: The request is always sent for one specific package (`package`). The `order_packages` field contains all packages
+belonging to the same order, including the one in `package`, so the client is able to pair the labels of a multi-package
+order. Pallets are not part of the list.
 
 ### Sample request
 
@@ -69,7 +77,6 @@ Associative field with info about package.
         "phone": "+420123456789",
         "email": "email@domain.tld"
       },
-      "order_package_count": 3,
       "order_packages": [
         {
           "id": 123456,
