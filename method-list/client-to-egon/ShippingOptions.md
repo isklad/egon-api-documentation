@@ -61,6 +61,7 @@ Sends back info about shipping companies and costs.
 |                              | `GPS_LONG`            |                         |   (String)    | GPS LONG of pickup point                                                                |
 |                              | `PACKET_CONSIGNMENT  ` |                         |   (Integer)   | Return transfer                                                                         |
 |                              | `IN_OPERATION  `       |                         |   (Integer)   | operation status of parcelshops or lockers, e.g. if the locker is full, status may be 0 |
+|                              | `WORKING_HOURS`        |                         | (Object/null) | Opening hours per weekday, `null` when unknown                                          |
 | `PRICES`                     |                        |                         |   (Object)    |                                                                                         |
 |                              | `WEIGHT_UNIT`          |                         |   (String)    | Weight unit                                                                             |
 |                              | `PRICE_UNIT`           |                         |   (String)    | Price unit                                                                              |
@@ -81,6 +82,36 @@ Sends back info about shipping companies and costs.
 |                              |                        | `CARD_FEE`              |   (Integer)   | Card payment fee                                                                        |
 |                              |                        | `CARD_FEE_UNIT`         |   (String)    | Fee unit for card card payment                                                          |
 |                              |                        | `OVERSIZE_FEE`         |   (Integer)   | Fee for oversize                                                                        |
+
+`WORKING_HOURS` holds one key per weekday (`monday` … `sunday`); each key is a list of
+`{"from", "to"}` intervals in `HH:MM`. An empty list means the pickup point is closed that day,
+a whole `null` means the carrier does not publish opening hours for that pickup point.
+A point open around the clock is reported as `00:00`–`23:59` on every day.
+
+```json
+{
+  "ID": 12345,
+  "EXTERNAL_ID": "KM10258601",
+  "NAME": "Parcelshop Jihlava",
+  "STREET": "Jana Masaryka",
+  "STREET_NUMBER": "1661/18",
+  "POSTAL_CODE": "58601",
+  "CITY": "Jihlava",
+  "GPS_LAT": "49.397284388",
+  "GPS_LONG": "15.585590805",
+  "PACKET_CONSIGNMENT": null,
+  "IN_OPERATION": 1,
+  "WORKING_HOURS": {
+    "monday": [{"from": "09:00", "to": "12:00"}, {"from": "12:30", "to": "17:00"}],
+    "tuesday": [{"from": "09:00", "to": "17:00"}],
+    "wednesday": [{"from": "09:00", "to": "17:00"}],
+    "thursday": [{"from": "09:00", "to": "17:00"}],
+    "friday": [{"from": "09:00", "to": "17:00"}],
+    "saturday": [{"from": "09:00", "to": "13:00"}],
+    "sunday": []
+  }
+}
+```
 
 ### Sample response
 
