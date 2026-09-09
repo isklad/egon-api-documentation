@@ -1,5 +1,11 @@
 # Order status list
 
+> ![deprecated](../assets/images/deprecated.png) **This static table will be removed.**
+> It is a snapshot that goes out of date whenever a status is added or renamed.
+> Call [`OrderStatusList`](../method-list/client-to-egon/OrderStatusList.md) instead — it returns the current list
+> in your API language, with the same IDs you receive as `status_id`.
+> See [Static code lists are being replaced by API methods](../deprecated/static-code-lists.md).
+
 | ID  | Description                                                 |
 |-----|-------------------------------------------------------------|
 | 0   | data received (waiting for processing)                      |

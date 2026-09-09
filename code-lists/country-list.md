@@ -1,5 +1,11 @@
 # Country list
 
+> ![deprecated](../assets/images/deprecated.png) **This static table will be removed.**
+> It is a snapshot that goes out of date whenever a country is added or enabled.
+> Call [`CountryList`](../method-list/client-to-egon/CountryList.md) instead — it returns the current list,
+> with currency codes, in your API language.
+> See [Static code lists are being replaced by API methods](../deprecated/static-code-lists.md).
+
 | ID  | Code | Country              |
 |-----|------|----------------------|
 | 2   | AE   | United Arab Emirates |

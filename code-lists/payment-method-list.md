@@ -1,5 +1,11 @@
 # Payment methods
 
+> ![deprecated](../assets/images/deprecated.png) **This static table will be removed.**
+> It is a snapshot that goes out of date whenever a payment method changes.
+> Call [`PaymentList`](../method-list/client-to-egon/PaymentList.md) instead — it returns the current list,
+> including the `is_paid` / `is_card` / `is_cod` flags, in your API language.
+> See [Static code lists are being replaced by API methods](../deprecated/static-code-lists.md).
+
 | ID   | Description                         |
 |------|-------------------------------------|
 | 1    | In cash                             |

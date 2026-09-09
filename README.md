@@ -43,33 +43,49 @@ and the `PRICE` element has already been removed from `delivery.xml`. If your in
     - [EGON-> Client](integration/egon-to-client.md)
 
 - **Method list Client -> EGON**
-    - [CreateEshopSetting](method-list/client-to-egon/CreateEshopSetting.md)
-    - [CreateNewOrder](method-list/client-to-egon/CreateNewOrder.md)
-    - [CreateProducer](method-list/client-to-egon/CreateProducer.md)
-    - [CreateSupplier](method-list/client-to-egon/CreateSupplier.md)
-    - [GetOrderInventoryExpiration](method-list/client-to-egon/GetOrderInventoryExpiration.md)
-    - [GetOrderStatus](method-list/client-to-egon/GetOrderStatus.md)
-    - [InventoryCardExpiration](method-list/client-to-egon/InventoryCardExpiration.md)
-    - [InventoryDetail](method-list/client-to-egon/InventoryDetail.md)
-    - [PackingOptions](method-list/client-to-egon/PackingOptions.md)
-    - [ShipmentNotify](method-list/client-to-egon/ShipmentNotify.md)
-    - [ShippingOptions](method-list/client-to-egon/ShippingOptions.md)
-    - [StornoOrder](method-list/client-to-egon/StornoOrder.md)
-    - [UpdateInventoryCard](method-list/client-to-egon/UpdateInventoryCard.md)
-    - [InventoryCardAttachmentCreate](method-list/client-to-egon/InventoryCardAttachmentCreate.md)
-    - [InventoryCardAttachmentList](method-list/client-to-egon/InventoryCardAttachmentList.md)
-    - [InventoryCardAttachmentDelete](method-list/client-to-egon/InventoryCardAttachmentDelete.md)
-    - [ChangeClaimStatus](method-list/client-to-egon/ChangeClaimStatus.md)
-    - [StockMovements](method-list/client-to-egon/StockMovements.md)
-    - [CreateMyOrderOTP](method-list/client-to-egon/CreateMyOrderOTP.md)
-    - [SettlementList](method-list/client-to-egon/SettlementList.md)
-    - [SettlementItems](method-list/client-to-egon/SettlementItems.md)
-    - [SettlementItemDetail](method-list/client-to-egon/SettlementItemDetail.md)
-    - [CountryList](method-list/client-to-egon/CountryList.md)
-    - [PaymentList](method-list/client-to-egon/PaymentList.md)
-    - [OrderStatusList](method-list/client-to-egon/OrderStatusList.md)
-    - [PlatformList](method-list/client-to-egon/PlatformList.md)
-    - [DeliveryList](method-list/client-to-egon/DeliveryList.md)
+
+    - *Orders*
+        - [CreateNewOrder](method-list/client-to-egon/CreateNewOrder.md)
+        - [StornoOrder](method-list/client-to-egon/StornoOrder.md)
+        - [GetOrderStatus](method-list/client-to-egon/GetOrderStatus.md)
+        - [GetOrderInventoryExpiration](method-list/client-to-egon/GetOrderInventoryExpiration.md)
+
+    - *Products and stock*
+        - [UpdateInventoryCard](method-list/client-to-egon/UpdateInventoryCard.md)
+        - [InventoryDetail](method-list/client-to-egon/InventoryDetail.md)
+        - [InventoryCardExpiration](method-list/client-to-egon/InventoryCardExpiration.md)
+        - [StockMovements](method-list/client-to-egon/StockMovements.md)
+        - [ShipmentNotify](method-list/client-to-egon/ShipmentNotify.md)
+        - [CreateSupplier](method-list/client-to-egon/CreateSupplier.md)
+        - [CreateProducer](method-list/client-to-egon/CreateProducer.md)
+
+    - *Product label attachments*
+        - [InventoryCardAttachmentCreate](method-list/client-to-egon/InventoryCardAttachmentCreate.md)
+        - [InventoryCardAttachmentList](method-list/client-to-egon/InventoryCardAttachmentList.md)
+        - [InventoryCardAttachmentDelete](method-list/client-to-egon/InventoryCardAttachmentDelete.md)
+
+    - *Shipping and packing*
+        - [DeliveryList](method-list/client-to-egon/DeliveryList.md)
+        - [ShippingOptions](method-list/client-to-egon/ShippingOptions.md)
+        - [PackingOptions](method-list/client-to-egon/PackingOptions.md)
+
+    - *Claims and MyOrder*
+        - [ChangeClaimStatus](method-list/client-to-egon/ChangeClaimStatus.md)
+        - [CreateMyOrderOTP](method-list/client-to-egon/CreateMyOrderOTP.md)
+
+    - *Settlements*
+        - [SettlementList](method-list/client-to-egon/SettlementList.md)
+        - [SettlementItems](method-list/client-to-egon/SettlementItems.md)
+        - [SettlementItemDetail](method-list/client-to-egon/SettlementItemDetail.md)
+
+    - *Account setup*
+        - [CreateEshopSetting](method-list/client-to-egon/CreateEshopSetting.md)
+        - [PlatformList](method-list/client-to-egon/PlatformList.md)
+
+    - *Reference data*
+        - [CountryList](method-list/client-to-egon/CountryList.md)
+        - [PaymentList](method-list/client-to-egon/PaymentList.md)
+        - [OrderStatusList](method-list/client-to-egon/OrderStatusList.md)
 
 - **Method list EGON -> Client**
     - [GetInvoiceUrl](method-list/egon-to-client/GetInvoiceUrl.md)
@@ -81,15 +97,16 @@ and the `PRICE` element has already been removed from `delivery.xml`. If your in
 
 - **Code lists**
     - [Response and error codes](code-lists/response-codes.md)
-    - [Country list](code-lists/country-list.md)
+    - [Country list](code-lists/country-list.md) ![deprecated](assets/images/deprecated.png)
     - [Attachment type list](code-lists/attachment-type-list.md)
-    - [Order status list](code-lists/order-statuses.md)
+    - [Order status list](code-lists/order-statuses.md) ![deprecated](assets/images/deprecated.png)
     - [Package tracking code list](code-lists/package-tracking-codes.md)
     - [MyOrder claim status list](code-lists/myorder_claim_statuses.md)
     - [MyOrder claim item type list](code-lists/myorder_claim_item_types.md)
-    - [Payment method list](code-lists/payment-method-list.md)
-    - [Transport type list](code-lists/transport-type-list.md)
+    - [Payment method list](code-lists/payment-method-list.md) ![deprecated](assets/images/deprecated.png)
+    - [Transport type list](code-lists/transport-type-list.md) ![deprecated](assets/images/deprecated.png)
 
 - **Deprecations**
     - [XML feeds are being removed](deprecated/xml-feeds.md)
+    - [Static code lists are being replaced by API methods](deprecated/static-code-lists.md)
 

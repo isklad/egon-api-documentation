@@ -1,5 +1,12 @@
 # Transport type list
 
+> ![deprecated](../assets/images/deprecated.png) **This static table will be removed.**
+> It is a snapshot that goes out of date whenever a shipping company is added.
+> The transport type of each shipping company available to you is returned as `transfer_type` and
+> `transfer_type_name` by [`DeliveryList`](../method-list/client-to-egon/DeliveryList.md) and
+> [`ShippingOptions`](../method-list/client-to-egon/ShippingOptions.md).
+> See [Static code lists are being replaced by API methods](../deprecated/static-code-lists.md).
+
 | ID  | Description                                      |
 |-----|--------------------------------------------------|
 | 2   | DPD Slovakia                                     |
