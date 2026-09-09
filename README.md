@@ -41,6 +41,7 @@ and the `PRICE` element has already been removed from `delivery.xml`. If your in
 - **Integration manuals**
     - [Client-> EGON](integration/client-to-egon.md)
     - [EGON-> Client](integration/egon-to-client.md)
+    - [Response and error codes](code-lists/response-codes.md)
 
 - **Method list Client -> EGON**
 
@@ -63,15 +64,19 @@ and the `PRICE` element has already been removed from `delivery.xml`. If your in
         - [InventoryCardAttachmentCreate](method-list/client-to-egon/InventoryCardAttachmentCreate.md)
         - [InventoryCardAttachmentList](method-list/client-to-egon/InventoryCardAttachmentList.md)
         - [InventoryCardAttachmentDelete](method-list/client-to-egon/InventoryCardAttachmentDelete.md)
+        - [InventoryCardAttachmentTypeList](method-list/client-to-egon/InventoryCardAttachmentTypeList.md)
 
     - *Shipping and packing*
         - [DeliveryList](method-list/client-to-egon/DeliveryList.md)
         - [ShippingOptions](method-list/client-to-egon/ShippingOptions.md)
         - [PackingOptions](method-list/client-to-egon/PackingOptions.md)
+        - [TrackingStatusList](method-list/client-to-egon/TrackingStatusList.md)
 
     - *Claims and MyOrder*
         - [ChangeClaimStatus](method-list/client-to-egon/ChangeClaimStatus.md)
         - [CreateMyOrderOTP](method-list/client-to-egon/CreateMyOrderOTP.md)
+        - [MyOrderClaimStatusList](method-list/client-to-egon/MyOrderClaimStatusList.md)
+        - [MyOrderClaimItemTypeList](method-list/client-to-egon/MyOrderClaimItemTypeList.md)
 
     - *Settlements*
         - [SettlementList](method-list/client-to-egon/SettlementList.md)
@@ -95,16 +100,15 @@ and the `PRICE` element has already been removed from `delivery.xml`. If your in
     - [MyOrderClaimUpdate](method-list/egon-to-client/MyOrderClaimUpdate.md)
     - [GetShippingLabel](method-list/egon-to-client/GetShippingLabel.md)
 
-- **Code lists**
-    - [Response and error codes](code-lists/response-codes.md)
-    - [Country list](code-lists/country-list.md) ![deprecated](assets/images/deprecated.png)
+- **Code lists** ![deprecated](assets/images/deprecated.png) — being [replaced by API methods](deprecated/static-code-lists.md)
+    - [Country list](code-lists/country-list.md)
     - [Attachment type list](code-lists/attachment-type-list.md)
-    - [Order status list](code-lists/order-statuses.md) ![deprecated](assets/images/deprecated.png)
+    - [Order status list](code-lists/order-statuses.md)
     - [Package tracking code list](code-lists/package-tracking-codes.md)
     - [MyOrder claim status list](code-lists/myorder_claim_statuses.md)
     - [MyOrder claim item type list](code-lists/myorder_claim_item_types.md)
-    - [Payment method list](code-lists/payment-method-list.md) ![deprecated](assets/images/deprecated.png)
-    - [Transport type list](code-lists/transport-type-list.md) ![deprecated](assets/images/deprecated.png)
+    - [Payment method list](code-lists/payment-method-list.md)
+    - [Transport type list](code-lists/transport-type-list.md)
 
 - **Deprecations**
     - [XML feeds are being removed](deprecated/xml-feeds.md)

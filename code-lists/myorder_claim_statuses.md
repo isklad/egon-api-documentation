@@ -1,5 +1,10 @@
 # MyOrder claims and returns statuses
 
+> ![deprecated](../assets/images/deprecated.png) **This static table will be removed.**
+> Call [`MyOrderClaimStatusList`](../method-list/client-to-egon/MyOrderClaimStatusList.md) instead — it returns the
+> current list in your API language.
+> See [Static code lists are being replaced by API methods](../deprecated/static-code-lists.md).
+
 
 | ID   | Description                           |
 |------|---------------------------------------|
