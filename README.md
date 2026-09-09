@@ -27,6 +27,12 @@ merchant, is necessary to implement.
 Please subscribe :eyes: :thumbsup: to this repository and stay informed about our future changes.
 See more at [Managing subscriptions and notifications on GitHub](https://docs.github.com/en/account-and-profile/managing-subscriptions-and-notifications-on-github)
 
+## ![deprecated](assets/images/deprecated.png) XML feeds are being removed
+
+All public XML feeds served from `https://api.isklad.com/xml-feed/` will be switched off after **31 December 2026**,
+and the `PRICE` element has already been removed from `delivery.xml`. If your integration downloads any of them, see
+[XML feeds are being removed](deprecated/xml-feeds.md) for the replacement API method of each feed.
+
 ## Table of contents:
 
 - **Examples**
@@ -59,6 +65,11 @@ See more at [Managing subscriptions and notifications on GitHub](https://docs.gi
     - [SettlementList](method-list/client-to-egon/SettlementList.md)
     - [SettlementItems](method-list/client-to-egon/SettlementItems.md)
     - [SettlementItemDetail](method-list/client-to-egon/SettlementItemDetail.md)
+    - [CountryList](method-list/client-to-egon/CountryList.md)
+    - [PaymentList](method-list/client-to-egon/PaymentList.md)
+    - [OrderStatusList](method-list/client-to-egon/OrderStatusList.md)
+    - [PlatformList](method-list/client-to-egon/PlatformList.md)
+    - [DeliveryList](method-list/client-to-egon/DeliveryList.md)
 
 - **Method list EGON -> Client**
     - [GetInvoiceUrl](method-list/egon-to-client/GetInvoiceUrl.md)
@@ -78,4 +89,7 @@ See more at [Managing subscriptions and notifications on GitHub](https://docs.gi
     - [MyOrder claim item type list](code-lists/myorder_claim_item_types.md)
     - [Payment method list](code-lists/payment-method-list.md)
     - [Transport type list](code-lists/transport-type-list.md)
+
+- **Deprecations**
+    - [XML feeds are being removed](deprecated/xml-feeds.md)
 

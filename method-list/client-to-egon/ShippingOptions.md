@@ -1,12 +1,15 @@
 # ShippingOptions
 
-Sends back info about shipping companies and costs.
+Sends back info about a shipping company and your prices for it: countries, pickup points, cut-off times and
+tariffs.
+
+Use [`DeliveryList`](DeliveryList.md) to get the `delivery_id` values enabled for your account.
 
 ## :arrow_forward: Input parameters:
 
 | parameter      |     |     format     | allowed values | mandatory / default value | description         |
 |:---------------|:----|:--------------:|:--------------:|:-------------------------:|:--------------------|
-| `delivery_id` |     | (integer/null) |       -        |    :heavy_check_mark:     | Shipping company ID |
+| `delivery_id` |     |   (integer)    |       -        |    :heavy_check_mark:     | Shipping company ID, see [DeliveryList](DeliveryList.md) |
 
 ### Sample request
 
