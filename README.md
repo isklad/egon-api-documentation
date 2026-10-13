@@ -62,6 +62,7 @@ and the `PRICE` element has already been removed from `delivery.xml`. If your in
 
     - *Product label attachments*
         - [InventoryCardAttachmentCreate](method-list/client-to-egon/InventoryCardAttachmentCreate.md)
+        - [InventoryCardAttachmentUpdate](method-list/client-to-egon/InventoryCardAttachmentUpdate.md)
         - [InventoryCardAttachmentList](method-list/client-to-egon/InventoryCardAttachmentList.md)
         - [InventoryCardAttachmentDelete](method-list/client-to-egon/InventoryCardAttachmentDelete.md)
         - [InventoryCardAttachmentTypeList](method-list/client-to-egon/InventoryCardAttachmentTypeList.md)

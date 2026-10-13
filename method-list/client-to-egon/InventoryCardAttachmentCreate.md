@@ -1,6 +1,6 @@
 # InventoryCardAttachmentCreate
 
-Upload a PDF product label (attachment) to an inventory card for a given destination country. Only **one** attachment can exist per inventory card and country combination.
+Upload a PDF product label (attachment) to an inventory card for a given destination country. Only **one** attachment can exist per inventory card and country combination. To replace the PDF of an existing attachment, use [InventoryCardAttachmentUpdate](InventoryCardAttachmentUpdate.md).
 
 ## :arrow_forward: Input parameters:
 
@@ -67,7 +67,7 @@ A `301: Bad Request` is returned in the following cases:
 - Invalid `attachment_type` (unknown or disabled)
 - Inventory card not found for the given `item_id`
 - Invalid PDF format / failed to store the attachment
-- An attachment already exists for this inventory card and country combination — in this case the existing attachment ID is returned in `resp_data.attachment_id`
+- An attachment already exists for this inventory card and country combination — in this case the existing attachment ID is returned in `resp_data.attachment_id` and can be passed to [InventoryCardAttachmentUpdate](InventoryCardAttachmentUpdate.md)
 
 ```json
 {

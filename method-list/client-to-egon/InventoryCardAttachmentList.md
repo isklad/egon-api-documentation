@@ -31,7 +31,7 @@ List all product label attachments belonging to a single inventory card.
 | parameter     |                |  |   format   | description                                                              |
 |:--------------|:---------------|--|:----------:|:-------------------------------------------------------------------------|
 | `attachments` |                |  |  (Array)   | List of attachments for the inventory card                               |
-|               | `id`           |  | (Integer)  | Attachment ID (use with `InventoryCardAttachmentDelete`)                 |
+|               | `id`           |  | (Integer)  | Attachment ID (use with `InventoryCardAttachmentUpdate` / `InventoryCardAttachmentDelete`) |
 |               | `name`         |  |  (String)  | Original file name of the uploaded PDF                                   |
 |               | `type`         |  | (Integer)  | [Attachment (label) type](../../code-lists/attachment-type-list.md) ID   |
 |               | `country_code` |  |  (String)  | Destination [country code](../../code-lists/country-list.md) (e.g. `SK`) |
