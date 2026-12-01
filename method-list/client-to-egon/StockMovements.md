@@ -2,6 +2,9 @@
 
 List the stock movements for the specified date range.
 
+Movements are aggregated per document and inventory. Missing items are listed as separate outgoing rows, one per time
+they were reported (`created_at`).
+
 ## :arrow_forward: Input parameters:
 
 | parameter       |          |      |   format   | allowed values |     mandatory      | description        |
