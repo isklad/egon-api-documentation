@@ -47,7 +47,7 @@ List the stock movements for the specified date range.
 |                      | `source`                |        |   (Integer)    | Document source ID (package, order, ...)       |
 |                      | `direction`             |        |    (String)    | in/out                                         |
 | `count`              |                         |        |   (Integer)    | inventory movement count                       |
-| `smallest_count`     |                         |        |   (Integer)    | smallest inventory movement count              |
+| `smallest_count`     |                         |        |   (Integer)    | [^1] smallest inventory movement count         |
 | `in_package_box_id`  |                         |        | (Integer/null) | package box id - in case of incoming products  |
 | `in_package_box_ean` |                         |        | (String/null)  | package box ean - in case of incoming products |
 | `in_package_details` |                         |        | (Object/null)  | package details - in case of incoming products |
@@ -56,6 +56,10 @@ List the stock movements for the specified date range.
 |                      | `supplier_name`         |        | (String/null)  | supplier name                                  |
 |                      | `shipping_company_id`   |        | (Integer/null) | shipping company id                            |
 |                      | `shipping_company_name` |        | (String/null)  | shipping company name                          |
+| `counterparty_type`  |                         |        | (String/null)  | [^2] `supplier`, `customer`, `other` or `null` |
+| `order`              |                         |        | (Object/null)  | [^3] customer order of the movement            |
+|                      | `id`                    |        |   (Integer)    | order ID                                       |
+|                      | `original_order_id`     |        |    (String)    | order number from your shop                    |
 
 ### Sample response
 
@@ -89,10 +93,53 @@ List the stock movements for the specified date range.
           "smallest_count": 10,
           "in_package_box_id": 123,
           "in_package_box_ean": "IN_PACKAGE_BOX_EAN",
-          "in_package_details": null
+          "in_package_details": {
+            "id": 123,
+            "supplier_id": 12,
+            "supplier_name": "SUPPLIER_NAME",
+            "shipping_company_id": null,
+            "shipping_company_name": null
+          },
+          "counterparty_type": "supplier",
+          "order": null
+        },
+        {
+          "created_at": "2024-06-01 15:30:00",
+          "inventory": {
+            "inventory_id": 123,
+            "barcode": "654654654",
+            "item_id": "ITEM_ID",
+            "catalog_nr": "CATALOG_NR",
+            "inventory_name": "INVENTORY_NAME"
+          },
+          "document": {
+            "id": 124,
+            "type_name": "TYPE_NAME",
+            "source": 456,
+            "direction": "out"
+          },
+          "count": 1,
+          "smallest_count": 1,
+          "in_package_box_id": null,
+          "in_package_box_ean": null,
+          "in_package_details": null,
+          "counterparty_type": "customer",
+          "order": {
+            "id": 456,
+            "original_order_id": "ORIGINAL_ORDER_ID"
+          }
         }
       ]
     }
   }
 }
 ```
+
+[^1]: - count in the smallest unit of the paired inventory. Products stocked in larger packages (e.g. cartons) are later
+split into single pieces, so to track stock levels sum `smallest_count` per `item_id`, not `count` per `inventory_id`.
+We recommend downloading the movements daily and keeping your own running stock levels from them.
+[^2]: - `supplier` - incoming stock from a supplier (see `in_package_details`); `customer` - outgoing shipment of a
+customer order or incoming return of a customer order (see `document.direction` and `order`); `other` - incoming stock
+from another sender; `null` - movements without a counterparty (missing items, consumables)
+[^3]: - filled for `customer` movements only; no personal data of the customer is exported, use `original_order_id` to
+look the order up in your shop
