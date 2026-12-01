@@ -57,6 +57,7 @@ logging in to the system.
 | `myorder_url`           | (string) | URL to the MyOrder page, order detail                              |
 | `myorder_url_otp`       | (string) | [^3] URL to the MyOrder page, order detail, only one-time-password |
 | `myorder_url_otp_claim` | (string) | [^3] URL to the MyOrder page, claim detail, only one-time-password |
+| `valid_until`           | (string) | [^4] Expiration of the OTP, ISO 8601 (e.g. `2026-12-31T10:15:00+01:00`) |
 
 ### Sample response
 
@@ -70,6 +71,7 @@ logging in to the system.
     "myorder_url": "https://domain.tld/...",
     "myorder_url_otp": "https://domain.tld/...",
     "myorder_url_otp_claim": "https://domain.tld/...",
+    "valid_until": "2026-12-31T10:15:00+01:00",
     "resp_code": 401,
     "resp_note": "401: Entry Created"
   }
@@ -80,3 +82,5 @@ logging in to the system.
 [^2]: - mandatory only if you dont specify `order_id`
 [^3]: - OTP (one time password) is the same for all links, so if you use `myorder_url_otp` you cant use
 `myorder_url_otp_claim` and vice versa
+[^4]: - the OTP is valid for 30 days from its creation and is invalidated after its first use; expired OTPs are deleted.
+Each call creates a new OTP, so request it only when you actually send the link to the customer, not on every order sync
